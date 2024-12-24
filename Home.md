@@ -1,10 +1,12 @@
-# Table of content:
+# Table of contents:
 
 * [Definition of Ready (DoR)](#definition-of-ready-dor)
 
 * [Definition of Done (DoD)](#definition-of-done-dod) 
 
 * [Release notes template](https://github.com/BrandlyIO/brandly-parent-repository/wiki/Release-notes-template)
+
+* [Onboarding checklist](#onboarding-checklist)
 
 
 
@@ -28,7 +30,7 @@ The Definition of Ready specifies the conditions that need to be met for a featu
 
 **Designs (UI/UX) Available:**
 * If applicable, UI/UX designs are available and reviewed.
-* Any wireframes, mockups, or prototypes are available for frontend implementation.
+* Any wireframes, mockups, or prototypes are available for front-end implementation.
 
 **Non-Functional Requirements Defined:**
 * Performance, security, scalability, and other non-functional requirements are identified (e.g., load time, security measures like HTTPS, GDPR compliance).
@@ -51,7 +53,7 @@ The Definition of Done specifies the criteria that need to be met before a featu
 
 **Code is Complete:**
 * All the required code for the feature has been written and committed.
-* Code follows best practices, design patterns, and is aligned with the project's coding standards.
+* Code follows best practices, and design patterns, and is aligned with the project's coding standards.
 
 Code Review and Approval:
 * The code has been reviewed by at least one other developer (peer review) and any required changes have been made.
@@ -92,5 +94,12 @@ Stakeholder Approval (if applicable):
 * The feature has passed any necessary review or user acceptance testing (UAT).
 
 Ready for Release:
-* The feature is ready for release to production, and it has been deployed to a staging environment.
+* The feature is ready for production release, and it has been deployed to a staging environment.
 * The release process is documented, and the team is prepared to roll out the feature to production when needed.
+
+## Onboarding checklist
+### What you need before starting your work:
++ Access to [Jira](https://brandly.atlassian.net/jira/software/projects/BRDL/boards/1) (you need to be added to the appropriate team)
++ Access to [GitHub Organization](https://brandly.atlassian.net/jira/software/projects/BRDL/boards/1)
++ Access to [Slack](https://app.slack.com/) workspace
++ Access to recurring meetings in Google Meets
