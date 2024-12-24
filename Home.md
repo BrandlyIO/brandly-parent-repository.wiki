@@ -4,6 +4,8 @@
 
 * [Definition of Done (DoD)](#definition-of-done-dod) 
 
+* [Release notes template](https://github.com/BrandlyIO/brandly-parent-repository/wiki/Release-notes-template)
+
 
 
 ## Definition of Ready (DoR)
