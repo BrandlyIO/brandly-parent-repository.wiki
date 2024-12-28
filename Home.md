@@ -8,6 +8,8 @@
 
 * [Onboarding checklist](#onboarding-checklist)
 
+* [Getting Started Resources](https://github.com/BrandlyIO/brandly-parent-repository/wiki/Getting-Started-Resources)
+
 
 
 ## Definition of Ready (DoR)
