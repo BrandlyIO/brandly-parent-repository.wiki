@@ -10,6 +10,8 @@
 
 * [Getting Started Resources](https://github.com/BrandlyIO/brandly-parent-repository/wiki/Getting-Started-Resources)
 
+* [Technical Decision Diagram](#technical-decision-diagram)
+
 
 
 ## Definition of Ready (DoR)
@@ -105,3 +107,8 @@ Ready for Release:
 + Access to [GitHub Organization](https://brandly.atlassian.net/jira/software/projects/BRDL/boards/1)
 + Access to [Slack](https://app.slack.com/) workspace
 + Access to recurring meetings in Google Meets
+
+## Technical Decision Diagram
+
+![image](https://github.com/user-attachments/assets/29cb901d-e5e9-491c-a980-7916adf3b081)
+
