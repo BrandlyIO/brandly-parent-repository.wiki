@@ -110,5 +110,7 @@ Ready for Release:
 
 ## Technical Decision Diagram
 
+### How you should make a technical decision during development:
+
 ![image](https://github.com/user-attachments/assets/29cb901d-e5e9-491c-a980-7916adf3b081)
 
