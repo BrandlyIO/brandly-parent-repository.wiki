@@ -25,9 +25,7 @@
      - *Overview*: Components, state, props, setting up a basic React project.
 
 2. **Next.js**  
-   - [Next.js Crash Course by Net Ninja (Next.js 12)](https://www.youtube.com/watch?v=_T-tQ6hhFug)  
-   - [Next.js Crash Course by Net Ninja (Next.js 13)](https://www.youtube.com/watch?v=ZfRw9C1c9KQ)  
-     - *Note*: If you prefer the new App Router introduced in Next.js 13.
+   - [Next.js Crash Course by Net Ninja (Next.js 13)](https://www.youtube.com/playlist?list=PL4cUxeGkcC9jZIVqmy_QhfQdi6mzQvJnT) 
 
 3. **TypeScript**  
    - [TypeScript Crash Course by Traversy Media](https://www.youtube.com/watch?v=BCg4U1FzODs)  
@@ -41,16 +39,12 @@
 **Topic**: Figma + Vector Graphics
 
 1. **Figma Basics**  
-   - [Figma Crash Course by DesignCourse](https://www.youtube.com/watch?v=3u6VZ5bZ-h0)  
-     - *Duration*: ~53m  
+   - [Figma Crash Course by DesignCourse](https://youtu.be/dYtdv--qd_U?si=dslCYxQWxgnFQzMF)  
+     - *Duration*: ~1h 9m  
      - *Overview*: Fundamental Figma tools, auto-layout, UI design basics.
 
-2. **Vector Graphics Essentials**  
-   - [Adobe Illustrator / Vector Basics by Dansky](https://www.youtube.com/watch?v=OQuF26CMkRA)  
-     - *Note*: Although it uses Illustrator, vector concepts (paths, shapes, layers) apply to Figma too.
-
-3. **Optional**  
-   - [Figma Official Get Started Guides](https://help.figma.com/hc/en-us/categories/360002051573-Get-Started-in-Figma)  
+2. **Optional**  
+   - [Figma Official Get Started Guides](https://help.figma.com/hc/en-us/categories/360002051613-Get-started)  
      - Text-based tutorials for deeper exploration.
 
 ---
@@ -60,16 +54,12 @@
 **Topic**: BA Concepts, Requirements Gathering, Data Basics
 
 1. **BA Fundamentals**  
-   - [Business Analyst Crash Course by IIBA](https://www.youtube.com/watch?v=3JXINB7C7k4)  
+   - [Business Analyst Course](https://www.youtube.com/playlist?list=PLoiumPLWBL_4DfEwSz8dw0Y7VxHqZP-oy)  
      - *Overview*: Intro to business analysis roles, requirement documentation, etc.
 
 2. **Data Types & Basic Modeling**  
-   - [Database Concepts Simply Explained by Tech Primers](https://www.youtube.com/watch?v=S7FElUGusvA)  
+   - [Database Concepts Simply Explained by Tech Primers](https://youtu.be/wR0jg0eQsZA?si=YOYtZMSoF8IJQuJd)  
      - *Why*: Understanding tables, relations, and data structure helps in framing requirements.
-
-3. **Agile BA Concepts**  
-   - [Agile Business Analysis (Tutorial) by Visual Paradigm](https://www.youtube.com/watch?v=u6jhGFKTBXo)  
-     - *Overview*: How BA fits in an agile environment.
 
 ---
 
@@ -91,7 +81,7 @@
 ### Jira
 
 1. **Jira Tutorial for Beginners (Atlassian)**  
-   - [Jira Tutorial on YouTube](https://www.youtube.com/watch?v=JV8B9EdDW6k)  
+   - [Jira Tutorial on YouTube](https://youtu.be/fiWaMGCMyk8?si=IQikF5uQ4-0JemO6)  
    - *Official intro on tasks, backlogs, sprints.*
 
 2. **Atlassian Documentation**  
