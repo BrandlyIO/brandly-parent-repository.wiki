@@ -119,7 +119,11 @@ Ready for Release:
 ## Story Estimation Rules
 
 **1 Story Point** - Less then a day
+
 **2 Story Point** - 1 day to 3 days
+
 **3 Story Point** - 3 days to a week
+
 **5 Story Point** - a week to two weeks (one sprint)
+
 **8 Story Point** - more than two weeks (needs to be broken down into smaller ones)
