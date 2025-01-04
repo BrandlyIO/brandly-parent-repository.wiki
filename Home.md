@@ -12,6 +12,8 @@
 
 * [Technical Decision Diagram](#technical-decision-diagram)
 
+* [Story Estimation Rules](#story-estimation-rules)
+
 
 
 ## Definition of Ready (DoR)
@@ -114,3 +116,10 @@ Ready for Release:
 
 ![image](https://github.com/user-attachments/assets/29cb901d-e5e9-491c-a980-7916adf3b081)
 
+## Story Estimation Rules
+
+**1 Story Point** - Less then a day
+**2 Story Point** - 1 day to 3 days
+**3 Story Point** - 3 days to a week
+**5 Story Point** - a week to two weeks (one sprint)
+**8 Story Point** - more than two weeks (needs to be broken down into smaller ones)
