@@ -12,7 +12,7 @@
 
 ## Entity Details
 
-### 3.1 User
+### 1.1 User
 
 **Description:**  
 Stores information about platform administrators, company representatives, and participants.
@@ -30,7 +30,7 @@ Stores information about platform administrators, company representatives, and p
 
 ---
 
-### 3.2 Company
+### 1.2 Company
 
 **Description:**  
 Represents companies using the platform for events.
@@ -50,7 +50,7 @@ Represents companies using the platform for events.
 
 ---
 
-### 3.3 Event
+### 1.3 Event
 
 **Description:**  
 An event organized by a company to engage participants.
@@ -70,7 +70,7 @@ An event organized by a company to engage participants.
 
 ---
 
-### 3.4 Engagement
+### 1.4 Engagement
 
 **Description:**  
 Participant interactions (quizzes, games, polls).
