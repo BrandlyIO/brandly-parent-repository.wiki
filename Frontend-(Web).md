@@ -38,7 +38,7 @@ todo: move to separate page [?]
 
 ## File Structure Overview
 
-`
+
 brandly-fe/
 
 ├── public/             # Static assets (images, icons, etc.)
@@ -54,7 +54,7 @@ brandly-fe/
 ├── .env.local          # Environment variables (local development)
 ├── package.json        # Project dependencies and scripts
 └── next.config.js      # Next.js configuration
-`
+
 ### Explanation
 
 -`components/`: Contains modular, reusable pieces of the UI.
