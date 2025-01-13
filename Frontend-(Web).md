@@ -40,7 +40,6 @@ todo: move to separate page [?]
 
 
 brandly-fe/
-
 ├── public/             # Static assets (images, icons, etc.)
 ├── src/
 │   ├── components/    # Reusable React components
