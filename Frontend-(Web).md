@@ -36,4 +36,4 @@ npm run dev
 # Deployment 
 todo: move to separate page [?]
 
-###File Structure Overview
+#File Structure Overview
