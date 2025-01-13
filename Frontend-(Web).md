@@ -39,7 +39,7 @@ todo: move to separate page [?]
 ## File Structure Overview
 
 
-brandly-fe/
+brandly-fe/* 
 ├── public/             # Static assets (images, icons, etc.)
 ├── src/
 │   ├── components/    # Reusable React components
