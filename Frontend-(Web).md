@@ -39,20 +39,21 @@ todo: move to separate page [?]
 ## File Structure Overview
 
 
-* brandly-fe/* 
-├── public/             # Static assets (images, icons, etc.)
-├── src/
-│   ├── components/    # Reusable React components
-│   ├── pages/         # Next.js pages (route-based structure)
-│   ├── styles/        # Global and Tailwind CSS configuration
-│   ├── utils/         # Utility functions and helpers
-│   ├── hooks/         # Custom React hooks
-│   ├── contexts/      # Context API providers
-│   ├── services/      # API service integrations
-│   └── tests/         # Unit and integration tests
-├── .env.local          # Environment variables (local development)
-├── package.json        # Project dependencies and scripts
-└── next.config.js      # Next.js configuration
+`brandly-fe/
+- public/             # Static assets (images, icons, etc.)
+- src/
+  - components/       # Reusable React components
+  - pages/            # Next.js pages (route-based structure)
+  - styles/           # Global and Tailwind CSS configuration
+  - utils/            # Utility functions and helpers
+  - hooks/            # Custom React hooks
+  - contexts/         # Context API providers
+  - services/         # API service integrations
+  - tests/            # Unit and integration tests
+- .env.local          # Environment variables (local development)
+- package.json        # Project dependencies and scripts
+- next.config.js      # Next.js configuration
+`
 
 ### Explanation
 
