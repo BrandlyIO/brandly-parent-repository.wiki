@@ -75,8 +75,8 @@ brandly-fe/
 -`tests/`: Includes unit tests and integration tests for maintaining code quality.
 
 ## Branching Strategy
-1. Main branch (`main`):
-> This is the stable, production-ready code. Only fully tested and approved features should be merged here.
+1. Main branch (`main`):* 
+This is the stable, production-ready code. Only fully tested and approved features should be merged here.
 
 2. Development branch (`develop`):
 * This is where all development happens. Developers should always base their work on the `develop` branch.
