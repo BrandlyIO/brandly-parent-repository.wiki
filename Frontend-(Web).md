@@ -87,7 +87,7 @@ Each new feature should be developed in its own branch created from `develop`. F
 Bugfix branches (`bugfix/<bug-description>`):
 If there are issues that need to be fixed, create a bugfix branch. For example: git checkout -b bugfix/fix-login-bug dev
 
-# How to contribute
+### How to contribute
 - Always create a branch for your work based on `develop`.
 - Commit your changes and push the branch to the remote repository.
 - Create a pull request (PR) to merge your feature/bugfix branch into `develop`.
