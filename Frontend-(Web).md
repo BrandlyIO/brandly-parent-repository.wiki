@@ -80,7 +80,7 @@ brandly-fe/
 This is the stable, production-ready code. Only fully tested and approved features should be merged here.
 
 2. Development branch (`develop`):
-* This is where all development happens. Developers should always base their work on the `develop` branch.
+ This is where all development happens. Developers should always base their work on the `develop` branch.
 
 3. Feature branches (`feature/<feature-name>`):
 Each new feature should be developed in its own branch created from `develop`. For example: git checkout -b feature/login-system dev
