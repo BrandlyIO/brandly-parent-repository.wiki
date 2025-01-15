@@ -73,3 +73,24 @@ brandly-fe/
 -`services/`: Contains modules for handling network requests and API integrations.
 
 -`tests/`: Includes unit tests and integration tests for maintaining code quality.
+
+## Branching Strategy
+Main branch (`main`):
+This is the stable, production-ready code. Only fully tested and approved features should be merged here.
+
+Development branch (`develop`):
+This is where all development happens. Developers should always base their work on the `develop` branch.
+
+Feature branches (`feature/<feature-name>`):
+Each new feature should be developed in its own branch created from `develop`. For example: git checkout -b feature/login-system dev
+
+Bugfix branches (`bugfix/<bug-description>`):
+If there are issues that need to be fixed, create a bugfix branch. For example: git checkout -b bugfix/fix-login-bug dev
+
+## How to contribute
+-Always create a branch for your work based on `develop`.
+-Commit your changes and push the branch to the remote repository.
+-Create a pull request (PR) to merge your feature/bugfix branch into `develop`.
+-After testing and review, the PR can be merged into `main`.
+
+Along with the merging to the main, a new branch `release-x.x.x` has to be created along with release notes ([reference](https://github.com/BrandlyIO/brandly-parent-repository/wiki/Release-notes-template))
