@@ -88,9 +88,10 @@ Bugfix branches (`bugfix/<bug-description>`):
 If there are issues that need to be fixed, create a bugfix branch. For example: git checkout -b bugfix/fix-login-bug dev
 
 ## How to contribute
--Always create a branch for your work based on `develop`.
--Commit your changes and push the branch to the remote repository.
--Create a pull request (PR) to merge your feature/bugfix branch into `develop`.
--After testing and review, the PR can be merged into `main`.
+- Always create a branch for your work based on `develop`.
+- Commit your changes and push the branch to the remote repository.
+- Create a pull request (PR) to merge your feature/bugfix branch into `develop`.
+
+After testing and review, the PR can be merged into `main`.
 
 Along with the merging to the main, a new branch `release-x.x.x` has to be created along with release notes ([reference](https://github.com/BrandlyIO/brandly-parent-repository/wiki/Release-notes-template))
