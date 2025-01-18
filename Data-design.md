@@ -1,5 +1,8 @@
 # Entities Overview
 
+
+![image](https://github.com/user-attachments/assets/34afcfee-0610-4a07-9c4e-6ca998cc118c)
+
 ## Entities Overview
 | Entity      | Description                                    |
 |-------------|------------------------------------------------|
