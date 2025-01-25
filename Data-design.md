@@ -1,15 +1,7 @@
 # Entities Overview
 
 
-![image](https://github.com/user-attachments/assets/34afcfee-0610-4a07-9c4e-6ca998cc118c)
-
-## Entities Overview
-| Entity      | Description                                    |
-|-------------|------------------------------------------------|
-| **User**    | Information about platform users.             |
-| **Company** | Organizations using the platform.             |
-| **Event**   | Events organized by companies.                |
-| **Engagement** | Interactions of users (quizzes, polls, Kahoot, etc.). |
+![image](https://github.com/user-attachments/assets/81642574-b7f0-4e65-9c08-63d7ba1dec44)
 
 ---
 
