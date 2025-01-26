@@ -30,6 +30,13 @@ This document provides an overview of the infrastructure setup for our applicati
   - HTTP traffic is redirected to HTTPS.
 - **Server:** Amazon EC2 instance running Amazon Linux 1.
 
+### Database
+- **Service:** Amazon RDS
+- **Usage:** Development database
+- **Credentials:**
+  - Stored on the backend VM for security.
+  - Accessed as environment variables.
+
 ---
 
 ## Jenkins Configuration
@@ -66,4 +73,3 @@ The Jenkins server hosts two multi-branch pipelines to manage the CI/CD workflow
 - Each instance has NGINX configured to:
   - Serve as a reverse proxy.
   - Handle HTTP-to-HTTPS redirection.
-
