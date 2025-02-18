@@ -14,6 +14,8 @@
 
 * [Story Estimation Rules](#story-estimation-rules)
 
+* [From TODO to Completed process](#from-todo-to-completed-process)
+
 
 
 ## Definition of Ready (DoR)
@@ -127,3 +129,37 @@ Ready for Release:
 **5 Story Points** - a week to two weeks (one sprint)
 
 **8 Story Points** - more than two weeks (needs to be broken down into smaller ones)
+
+## From TODO to Completed process
+
+1. Go to [Board](https://brandly.atlassian.net/jira/software/projects/BRDL/boards/1) and Choose User Story you want to work on.
+2. Assign yourself to the User Story
+3. Move User Story to IN PROGRESS column
+4.1. If its a development task:
+   - Go to the appropriate repository (brandly-be / brandly-fe)
+   - Create an appropriate branch (feature/bugfix) from develop branch
+   - Open your IDE (IntelliJ IDEA / Visual Studio Code)
+   - Make ```git fetch``` to be able to see newly created branch
+   - Make ```git checkout your-new-branch``` to switch to newly created branch
+   - Writing some code
+   - Adding changed/created files to local git repository for tracking - ```git add .```
+   - Commiting changes to LOCAL git repository - ```git commit -m "message"```
+   - Push changes from LOCAL git to REMOTE git (github) - ```git push```
+   - Go to github -> Pull Requests
+   - Click **New Pull Request**
+   - Choose your branch as **compare** branch, and develop as **base** branch and click **Create Pull Request**
+   - Fill in the description (what was done, screenshots of testing)
+   - Click **Create Pull Request**
+   - Request review from your team members and IVAN
+   - Post a message in your team channel in Slack about your PR (pull request) with link to PR
+   - In your User Story on Jira add a label **PR**
+   - To a comments of your User Story add a link to PR
+   - If you got a comments - check whether you need to make changes to the code or simply answer to them
+   - if you need to make changes in the code - you are coding again, adding, committing and pushing to github again.
+   - After that, if you fixed what was asked for in comments - say that answering to the comments and click **Resolve conversation**
+   - After all fixes and addressed comments - ask for the review again (in Slack) for the same PR
+   - If new comments came out - fix again
+   - If no comments added in last review and PR was **Approved** by IVAN - click **Squash and Merge**
+   - Make a screenshot of merged Pull Request and add it to the comment section of your User Story
+   - Then go through each of the **Acceptance Criteria** of the User Story and make sure you attached to the comments evidences that proves each point
+   - Only if everything proved - you can move your User Story to **Completed** column
